@@ -1,0 +1,10 @@
+# Questao 09 - Media dos identificadores no intervalo
+primeiro = int(input("Informe o primeiro identificador: "))
+ultimo = int(input("Informe o ultimo identificador: "))
+inicio = min(primeiro, ultimo)
+fim = max(primeiro, ultimo)
+identificadores = list(range(inicio, fim + 1))
+media = sum(identificadores) / len(identificadores)
+print("Media dos identificadores:", media)
+print("Menor identificador:", inicio)
+print("Maior identificador:", fim)
